@@ -1,0 +1,18 @@
+[
+    {
+        "prompt": "What is artificial intelligence?",
+        "response": "Artificial intelligence is the simulation of human intelligence processes by machines, especially computer systems."
+    },
+    {
+        "prompt": "How does machine learning work?",
+        "response": "Machine learning works by using algorithms to analyze data, learn from it, and make predictions or decisions based on that data."
+    },
+    {
+        "prompt": "What is a neural network?",
+        "response": "A neural network is a series of algorithms that attempt to recognize underlying relationships in a set of data through a process that mimics the way the human brain operates."
+    },
+    {
+        "prompt": "What is deep learning?",
+        "response": "Deep learning is a subset of machine learning that uses neural networks with many layers (deep networks) to analyze various factors of data."
+    }
+]
